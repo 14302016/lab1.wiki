@@ -1,1 +1,1 @@
-Welcome to the lab1 wiki!
+[Usage](https://github.com/14302016/lab1/wiki/Usage)
