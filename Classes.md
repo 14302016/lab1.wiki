@@ -1,4 +1,4 @@
-*Main
-*Beverage
-   *CoffeBased
-   *TeaBased
+* Main
+* Beverage
+   * CoffeBased
+   * TeaBased
