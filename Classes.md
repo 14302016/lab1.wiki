@@ -1,4 +1,8 @@
 * Main
 * Beverage
-   * CoffeBased
-   * TeaBased
+   * BeverageWithIngredient
+      * Chocolate
+      * Ginger
+      * Jasmine
+      * Milk
+   
