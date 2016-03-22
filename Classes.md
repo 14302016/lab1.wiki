@@ -5,4 +5,12 @@
       * Ginger
       * Jasmine
       * Milk
-   
+   * CoffeeBeverage
+      * Espresso
+      * Decaf
+      * HouseBlend
+   * TeaBeverage
+      * RedTea
+      * WhiteTea
+      * GreenTea
+* InputHandler
